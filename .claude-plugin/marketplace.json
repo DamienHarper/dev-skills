@@ -1,0 +1,21 @@
+{
+    "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+    "name": "dev-skills",
+    "description": "Skills Claude Code de Damien Harper",
+    "owner": {
+        "name": "Damien Harper"
+    },
+    "plugins": [
+        {
+            "name": "fix-until-clean",
+            "description": "Boucle revue → corrections → contrôles → revue jusqu'à une revue propre, appelée par les pre-pr de chaque projet",
+            "version": "1.0.0",
+            "author": {
+                "name": "Damien Harper"
+            },
+            "source": "./plugins/fix-until-clean",
+            "category": "development",
+            "strict": false
+        }
+    ]
+}

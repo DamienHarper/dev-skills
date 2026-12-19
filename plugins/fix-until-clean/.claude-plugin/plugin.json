@@ -1,0 +1,10 @@
+{
+    "name": "fix-until-clean",
+    "description": "Boucle revue → corrections → contrôles → revue jusqu'à une revue propre, appelée par les pre-pr de chaque projet",
+    "version": "1.0.0",
+    "author": {
+        "name": "Damien Harper"
+    },
+    "repository": "https://github.com/DamienHarper/dev-skills",
+    "license": "MIT"
+}
